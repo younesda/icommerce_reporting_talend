@@ -1,0 +1,36 @@
+{
+  "itemId" : "_kDsfoHH3EfCs8_UObGEgiA",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_lymLMG32EfCK1o1NwYlpnw",
+    "parameterList" : [ {
+      "id" : "_ly67UW32EfCK1o1NwYlpnw",
+      "name" : "bd_AdditionalParams"
+    }, {
+      "id" : "_ly67V232EfCK1o1NwYlpnw",
+      "name" : "bd_Database"
+    }, {
+      "id" : "_ly67Vm32EfCK1o1NwYlpnw",
+      "name" : "bd_Login"
+    }, {
+      "id" : "_ly67Um32EfCK1o1NwYlpnw",
+      "name" : "bd_Password"
+    }, {
+      "id" : "_ly67U232EfCK1o1NwYlpnw",
+      "name" : "bd_Port"
+    }, {
+      "id" : "_ly67VW32EfCK1o1NwYlpnw",
+      "name" : "bd_Schema"
+    }, {
+      "id" : "_ly67VG32EfCK1o1NwYlpnw",
+      "name" : "bd_Server"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_J9k9YG38EfClN7J9E13kcg",
+    "parameterList" : [ {
+      "id" : "_J967oW38EfClN7J9E13kcg",
+      "name" : "projet"
+    } ]
+  } ]
+}

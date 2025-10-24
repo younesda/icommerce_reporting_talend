@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010">
+  <TalendMetadata:GenericSchemaConnection xmi:id="_P36voXFDEfCs8_UObGEgiA" name="repository.metadataGenericSchema" dataPackage="_P36vonFDEfCs8_UObGEgiA"/>
+  <TalendMetadata:GenericPackage xmi:id="_P36vonFDEfCs8_UObGEgiA" name="repository.metadataGenericSchema" dataManager="_P36voXFDEfCs8_UObGEgiA">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_P36vo3FDEfCs8_UObGEgiA" id="_ztPpoHFCEfCs8_UObGEgiA" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_P36vpHFDEfCs8_UObGEgiA" name="ID_VENTE" label="ID_VENTE" length="50" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_P36vpXFDEfCs8_UObGEgiA" name="CD_PRODUIT" label="CD_PRODUIT" length="50" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_P36vpnFDEfCs8_UObGEgiA" name="DT_VENTE" label="DT_VENTE" length="-1" talendType="id_Date" pattern="&quot;dd/MM/yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_P36vp3FDEfCs8_UObGEgiA" name="ID_CLIENT" label="ID_CLIENT" length="50" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_P36vqHFDEfCs8_UObGEgiA" name="QTE_VENTE" label="QTE_VENTE" length="-1" talendType="id_Integer"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_P36vqXFDEfCs8_UObGEgiA" name="PRIX_ACHAT" label="PRIX_ACHAT" length="-1" talendType="id_BigDecimal"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_P36vqnFDEfCs8_UObGEgiA" name="PRIX_VENTE" label="PRIX_VENTE" length="-1" talendType="id_BigDecimal"/>
+    </ownedElement>
+  </TalendMetadata:GenericPackage>
+</xmi:XMI>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_J967oG38EfClN7J9E13kcg" confirmationNeeded="false" name="Default">
+  <contextParameter xmi:id="_J967oW38EfClN7J9E13kcg" comment="" name="projet" prompt="projet?" promptNeeded="false" repositoryContextId="built-in" type="id_Directory" value="C:/PROJET_TALEND/ICOMMERCE/FILES/INPUT/"/>
+</talendfile:ContextType>

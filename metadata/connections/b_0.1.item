@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TalendMetadata:DatabaseConnection xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmi:id="_yrKrYGbrEfCpyuGNK28tBg" name="b" id="_HLlNsGbnEfCpyuGNK28tBg" label="b" DatabaseType="Microsoft SQL Server" DriverClass="com.microsoft.sqlserver.jdbc.SQLServerDriver" URL="jdbc:sqlserver://10.106.99.113:1433;DatabaseName=Base_Interface;" dbVersionString="MSSQL_PROP" Port="1433" Username="JDEODBC" Password="enc:system.encryption.key.v1:yurJDVXlsuNIlc3Xr/6lrI/XneAnBnTOoVxMQWhcfHewaHmR" ServerName="10.106.99.113" DatasourceName="" FileFieldName="" SID="Base_Interface" SqlSynthax="" StringQuote="" NullChar="" DbmsId="id_MSSQL" ProductId="SQL_SERVER" AdditionalParams="" StandardSQL="true" SQLMode="false" UiSchema="dbo">
+  <taggedValue xmi:id="_yrLScGbrEfCpyuGNK28tBg" tag="Is Conn Need Reload" value="false"/>
+  <taggedValue xmi:id="_yrie0GbrEfCpyuGNK28tBg" tag="package filter" value=""/>
+  <taggedValue xmi:id="_yrqaoGbrEfCpyuGNK28tBg" tag="Status" value=""/>
+  <taggedValue xmi:id="_yrqaoWbrEfCpyuGNK28tBg" tag="Version" value="0.1"/>
+  <taggedValue xmi:id="_yrqaombrEfCpyuGNK28tBg" tag="Purpose" value=""/>
+  <taggedValue xmi:id="_yrqao2brEfCpyuGNK28tBg" tag="Description" value=""/>
+  <taggedValue xmi:id="_yrqapGbrEfCpyuGNK28tBg" tag="Author" value=""/>
+  <taggedValue xmi:id="_yrqapWbrEfCpyuGNK28tBg" tag="otherParameter"/>
+  <parameters xmi:id="_yrLScWbrEfCpyuGNK28tBg" key="CONN_PARA_KEY_USERNAME" value="JDEODBC"/>
+</TalendMetadata:DatabaseConnection>
